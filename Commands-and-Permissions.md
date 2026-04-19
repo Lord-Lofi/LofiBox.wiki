@@ -13,6 +13,7 @@ The main command is `/lofibox`. Available aliases: `/mb`, `/crate`, `/lbox`.
 | `/lofibox list` | `lofibox.use` | List all loaded box IDs and names |
 | `/lofibox stats [player]` | `lofibox.use` | View your own open counts (or another player's with `lofibox.stats.others`) |
 | `/lofibox reload` | `lofibox.reload` | Reload all configs and box definitions |
+| `/lofibox editor` | `lofibox.editor` | Open the in-game box editor GUI |
 
 ---
 
@@ -38,6 +39,7 @@ The main command is `/lofibox`. Available aliases: `/mb`, `/crate`, `/lbox`.
 | `lofibox.reload` | op | Reload configs |
 | `lofibox.stats.others` | op | View another player's stats |
 | `lofibox.bypass` | op | Bypass `permission-required` on rewards — always eligible for every reward |
+| `lofibox.editor` | op | Open the in-game box editor GUI |
 
 ---
 

@@ -16,6 +16,7 @@ Welcome to the LofiBox documentation. Use the sidebar to navigate between pages.
 - [Custom Items](Custom-Items)
 - [Key System](Key-System)
 - [Vault Cost](Vault-Cost)
+- [Admin Editor](Admin-Editor)
 
 ---
 

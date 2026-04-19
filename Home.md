@@ -14,6 +14,7 @@ Welcome to the LofiBox documentation. Use the sidebar to navigate between pages.
 - [PlaceholderAPI](PlaceholderAPI)
 - [HeadDatabase Integration](HeadDatabase-Integration)
 - [Custom Items](Custom-Items)
+- [Key System](Key-System)
 
 ---
 

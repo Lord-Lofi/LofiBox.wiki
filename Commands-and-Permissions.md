@@ -7,7 +7,8 @@ The main command is `/lofibox`. Available aliases: `/mb`, `/crate`, `/lbox`.
 | Command | Permission | Description |
 |---|---|---|
 | `/lofibox give <box> <player> [amount]` | `lofibox.give` | Give a box item to a player |
-| `/lofibox open <box>` | `lofibox.use` | Open a box as a player — admins bypass item requirement |
+| `/lofibox givekey <tier> <player> [amount]` | `lofibox.give` | Give a key item to a player |
+| `/lofibox open <box>` | `lofibox.use` | Open a box as a player — admins bypass item and key requirements |
 | `/lofibox preview <box>` | `lofibox.use` | Open the reward preview GUI |
 | `/lofibox list` | `lofibox.use` | List all loaded box IDs and names |
 | `/lofibox stats [player]` | `lofibox.use` | View your own open counts (or another player's with `lofibox.stats.others`) |

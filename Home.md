@@ -25,10 +25,12 @@ Welcome to the LofiBox documentation. Use the sidebar to navigate between pages.
 LofiBox is a configurable mystery crate plugin for Paper 1.21.x. Players right-click a physical crate item to trigger a CSGO-style spin animation and receive a randomly weighted reward.
 
 **Highlights:**
-- YAML-driven crates — no in-game editor needed
+- YAML-driven crates — or use the in-game editor, no file editing required
 - Weighted reward pools with per-player permission gating
 - CSGO-style decelerating spin animation
 - Paginated reward preview GUI
-- HeadDatabase and custom item support
+- 7-tier physical key system with optional per-box key requirement
+- Optional per-box Vault economy cost
+- HeadDatabase and custom item support (MMOItems, Oraxen, etc.)
 - PlaceholderAPI stats
 - Hot reload — no server restart required

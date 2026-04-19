@@ -30,6 +30,16 @@ sounds:
   open: "block.chest.open"
   win: "entity.player.levelup"
 
+# Optional: require a specific key tier to open this box.
+# Valid values: wooden, stone, copper, iron, golden, diamond, netherite
+# Players with lofibox.admin bypass this check.
+# required-key: golden
+
+# Optional: charge a Vault economy cost on open.
+# Requires Vault + a compatible economy plugin (e.g. EssentialsX, CMI).
+# Set to 0 or omit to disable. Players with lofibox.admin bypass this check.
+# open-cost: 500.0
+
 # Reward definitions — see the Rewards & Actions page for full reward syntax.
 rewards:
   my_reward:
@@ -55,6 +65,15 @@ The `item:` section under the root of the box file defines what the box looks li
 | `custom-model-data` | No | Integer for resource-pack model overrides |
 | `head-database-id` | No | HeadDatabase ID — overrides `material` |
 | `item-data` | No | Base64 serialized item — for complex custom plugin items |
+
+---
+
+## Optional Box-Level Fields
+
+| Key | Description |
+|---|---|
+| `required-key` | Key tier required to open (e.g. `golden`). See [Key System](Key-System). |
+| `open-cost` | Vault economy cost charged on open (e.g. `500.0`). See [Vault Cost](Vault-Cost). |
 
 ---
 

@@ -62,6 +62,41 @@ give-success: "<prefix><green>Gave <white>{amount}x {box}<green> to <white>{play
 | `{count}` | stats-line |
 | `{amount}` | give-success, give-received |
 | `{id}` | list-line |
+| `{key}` | key-required, key-consumed |
+| `{cost}` | vault-insufficient-funds, vault-charged |
+| `{balance}` | vault-insufficient-funds |
+| `{prompt}` | editor-input-prompt |
+| `{error}` | editor-save-error |
+
+### Key System Messages
+
+```yaml
+key-required: "<prefix><red>This box requires a <white>{key}<red> to open."
+key-consumed: "<prefix><gray>Your <white>{key}<gray> was consumed."
+```
+
+### Vault Cost Messages
+
+```yaml
+vault-unavailable: "<prefix><red>Economy is not available on this server."
+vault-insufficient-funds: "<prefix><red>You need <white>{cost}<red> to open this box. <dark_gray>(balance: {balance})"
+vault-charged: "<prefix><gray>You were charged <white>{cost}<gray>."
+```
+
+### Admin Editor Messages
+
+```yaml
+editor-input-prompt: "<prefix><aqua>Chat input required: <white>{prompt}"
+editor-input-cancel: "<prefix><gray>Type <white>cancel<gray> to abort."
+editor-box-id-taken: "<prefix><red>A box with ID '<white>{id}<red>' already exists."
+editor-save-success: "<prefix><green>Box '<white>{box}<green>' saved and reloaded."
+editor-save-error: "<prefix><red>Could not save: <white>{error}"
+editor-deleted: "<prefix><yellow>Box '<white>{box}<yellow>' deleted."
+editor-hold-item: "<prefix><red>Hold an item in your main hand first."
+editor-invalid-number: "<prefix><red>That is not a valid number."
+editor-shift-to-delete: "<prefix><red>Shift-click to confirm deletion."
+editor-reward-no-item: "<prefix><red>Set the reward item before saving."
+```
 
 ---
 

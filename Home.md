@@ -15,6 +15,7 @@ Welcome to the LofiBox documentation. Use the sidebar to navigate between pages.
 - [HeadDatabase Integration](HeadDatabase-Integration)
 - [Custom Items](Custom-Items)
 - [Key System](Key-System)
+- [Vault Cost](Vault-Cost)
 
 ---
 

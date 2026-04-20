@@ -11,7 +11,7 @@ The main command is `/lofibox`. Available aliases: `/mb`, `/crate`, `/lbox`.
 | `/lofibox open <box>` | `lofibox.use` | Open a box as a player — admins bypass item and key requirements |
 | `/lofibox preview <box>` | `lofibox.use` | Open the reward preview GUI |
 | `/lofibox list` | `lofibox.use` | List all loaded box IDs and names |
-| `/lofibox stats [player]` | `lofibox.use` | View your own open counts (or another player's with `lofibox.stats.others`) |
+| `/lofibox stats [player]` | `lofibox.stats` | Open your own stats GUI. Requires `lofibox.stats.others` to view another player. |
 | `/lofibox reload` | `lofibox.reload` | Reload all configs and box definitions |
 | `/lofibox editor` | `lofibox.editor` | Open the in-game box editor GUI |
 
@@ -34,12 +34,15 @@ The main command is `/lofibox`. Available aliases: `/mb`, `/crate`, `/lbox`.
 | Permission | Default | Description |
 |---|---|---|
 | `lofibox.admin` | op | Grants all permissions |
-| `lofibox.use` | true | Open boxes, preview, list, view own stats |
-| `lofibox.give` | op | Give box items to players |
+| `lofibox.use` | true | Open boxes, preview, and list crates |
+| `lofibox.give` | op | Give box and key items to players |
 | `lofibox.reload` | op | Reload configs |
-| `lofibox.stats.others` | op | View another player's stats |
+| `lofibox.stats` | false | View your own stats GUI via `/lofibox stats` |
+| `lofibox.stats.others` | op | View another player's stats; also lets console/NPCs open the GUI on a target player's screen |
 | `lofibox.bypass` | op | Bypass `permission-required` on rewards — always eligible for every reward |
 | `lofibox.editor` | op | Open the in-game box editor GUI |
+
+`lofibox.stats` defaults to `false` so you can grant it selectively — for example, only through a Citizens NPC interaction — rather than giving all players direct command access.
 
 ---
 
@@ -57,10 +60,23 @@ No further setup is required — LofiBox reads permissions through the standard 
 
 ## NPC Integration (Citizens / other)
 
-Use the console-triggered open command to hook into NPC click events:
+### Stats GUI via NPC
+
+The most common pattern is to have a Citizens NPC open a player's stats GUI when clicked, without giving the player direct `/lofibox stats` access:
+
+1. Grant `lofibox.stats` to a group or leave it at the default `false`.
+2. Add a console command to the NPC click:
+   ```
+   lofibox stats %player_name%
+   ```
+   When run **as console**, this opens the stats GUI directly on `%player_name%`'s screen — no permission check on the player is needed.
+
+The `lofibox.stats.others` permission governs the console path, which defaults to `op` (console always bypasses this in practice).
+
+### Giving Boxes via NPC
 
 ```
-lofibox give mythic %player_name% 1
+lofibox give halloween %player_name% 1
 ```
 
 Or give the box to the player so they can open it themselves.

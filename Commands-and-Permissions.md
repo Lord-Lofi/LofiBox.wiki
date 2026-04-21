@@ -12,6 +12,7 @@ The main command is `/lofibox`. Available aliases: `/mb`, `/crate`, `/lbox`.
 | `/lofibox preview <box>` | `lofibox.use` | Open the reward preview GUI |
 | `/lofibox list` | `lofibox.use` | List all loaded box IDs and names |
 | `/lofibox stats [player]` | `lofibox.stats` | Open your own stats GUI. Requires `lofibox.stats.others` to view another player. |
+| `/lofibox redeem` | `lofibox.redeem` | Open your pending rewards GUI to claim items saved when your inventory was full |
 | `/lofibox reload` | `lofibox.reload` | Reload all configs and box definitions |
 | `/lofibox editor` | `lofibox.editor` | Open the in-game box editor GUI |
 
@@ -39,6 +40,7 @@ The main command is `/lofibox`. Available aliases: `/mb`, `/crate`, `/lbox`.
 | `lofibox.reload` | op | Reload configs |
 | `lofibox.stats` | false | View your own stats GUI via `/lofibox stats` |
 | `lofibox.stats.others` | op | View another player's stats; also lets console/NPCs open the GUI on a target player's screen |
+| `lofibox.redeem` | true | Open your own pending rewards GUI via `/lofibox redeem` |
 | `lofibox.bypass` | op | Bypass `permission-required` on rewards — always eligible for every reward |
 | `lofibox.editor` | op | Open the in-game box editor GUI |
 

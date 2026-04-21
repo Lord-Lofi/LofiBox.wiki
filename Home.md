@@ -12,6 +12,7 @@ Welcome to the LofiBox documentation. Use the sidebar to navigate between pages.
 - [Rewards & Actions](Rewards-and-Actions)
 - [Commands & Permissions](Commands-and-Permissions)
 - [Player Stats](Player-Stats)
+- [Pending Rewards](Pending-Rewards)
 - [PlaceholderAPI](PlaceholderAPI)
 - [HeadDatabase Integration](HeadDatabase-Integration)
 - [Custom Items](Custom-Items)
@@ -36,9 +37,12 @@ LofiBox is a configurable mystery crate plugin for Paper 1.21.x. Players right-c
 - Optional per-box Vault economy cost
 - HeadDatabase integration with 26 themed search-based categories
 - Seasonal availability windows and double-reward mechanic
-- Server broadcast and EssentialsXDiscord announce on head finds
+- Independent server broadcast and EssentialsXDiscord announce on head finds
+- Pending rewards system — full-inventory items saved and redeemable via `/lofibox redeem`
+- EssentialsX mail notification when rewards are held pending
 - Player stats GUI with NPC-trigger support
 - Public developer API for other plugins
 - Custom item support (MMOItems, Oraxen, etc.)
 - PlaceholderAPI stats
+- Automatic config migration — new keys added on upgrade without losing existing settings
 - Hot reload — no server restart required

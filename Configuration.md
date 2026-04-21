@@ -8,7 +8,9 @@ LofiBox has two configuration files: `config.yml` for behaviour settings and `me
 
 ```yaml
 # What to do when a player's inventory is full when receiving a reward.
-# DROP  - drop the item at the player's feet
+# DROP    - drop the item at the player's feet
+# PENDING - save to pending rewards; player redeems via /lofibox redeem
+#           (EssX mail notification sent if EssentialsX is installed)
 full-inventory-action: DROP
 
 # Whether to show actual weight numbers in the preview GUI.
@@ -23,17 +25,30 @@ default-win-sound: "entity.player.levelup"
 
 # Firework burst on win.
 win-firework: true
+
+# Broadcast a server-wide message to all other online players when a head reward is won.
+head-found-broadcast: true
+
+# Post the head-found message to EssentialsXDiscord.
+# Independent of head-found-broadcast — both can be active simultaneously.
+discord-head-announce: false
+
+# The EssentialsXDiscord channel key to post to (from EssX Discord's config).
+discord-channel: "chat"
 ```
 
 ### Options
 
 | Key | Default | Description |
 |---|---|---|
-| `full-inventory-action` | `DROP` | What happens when the player's inventory is full on reward |
+| `full-inventory-action` | `DROP` | `DROP` drops item at feet; `PENDING` saves to `/lofibox redeem` queue |
 | `preview-show-weights` | `true` | Show exact weight numbers in the preview GUI |
 | `default-open-sound` | `block.chest.open` | Fallback open sound if not set per-box |
 | `default-win-sound` | `entity.player.levelup` | Fallback win sound if not set per-box |
 | `win-firework` | `true` | Spawn a firework at the player on win |
+| `head-found-broadcast` | `true` | Announce head wins to all other online players in server chat |
+| `discord-head-announce` | `false` | Post head wins to EssentialsXDiscord (requires EssentialsXDiscord) |
+| `discord-channel` | `chat` | EssentialsXDiscord channel key to post to |
 
 ---
 
@@ -67,6 +82,8 @@ give-success: "<prefix><green>Gave <white>{amount}x {box}<green> to <white>{play
 | `{balance}` | vault-insufficient-funds |
 | `{prompt}` | editor-input-prompt |
 | `{error}` | editor-save-error |
+| `{page}` | redeem-gui-title |
+| `{total}` | redeem-gui-title |
 
 ### Key System Messages
 
@@ -100,6 +117,12 @@ editor-reward-no-item: "<prefix><red>Set the reward item before saving."
 
 ---
 
+## Config Migration
+
+LofiBox automatically merges any missing keys from the bundled defaults into your existing config files on every startup and reload. You will never need to manually edit files after an upgrade — new keys appear with their defaults, and your existing values are preserved.
+
+---
+
 ## Hot Reload
 
-Run `/lofibox reload` to reload both config files and all box definitions without restarting the server.
+Run `/lofibox reload` to reload all config files and box definitions without restarting the server.

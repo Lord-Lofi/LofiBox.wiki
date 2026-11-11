@@ -4,7 +4,7 @@
 
 | Dependency | Required | Notes |
 |---|---|---|
-| Paper 1.21.x | ✅ Yes | Spigot is not supported |
+| Paper 26.3 | ✅ Yes | Needs Java 25. Spigot is not supported. Use LofiBox 1.5.5 for Paper 1.21 |
 | PlaceholderAPI | ❌ Optional | For stat placeholders |
 | HeadDatabase | ❌ Optional | For HDB heads in boxes/rewards |
 | LuckPerms | ❌ Optional | Uses standard Bukkit permissions — LP compatible out of the box |

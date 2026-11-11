@@ -84,4 +84,4 @@ When building an item, LofiBox checks in this order:
 2. `item-data` — deserializes base64 snapshot
 3. `material` — standard Bukkit material (default: `CHEST`)
 
-Any `name`, `lore`, `custom-model-data`, and `enchants` keys are applied on top of whichever base item was resolved.
+Any `name`, `lore`, `custom-model-data`, and `enchants` keys are applied on top of whichever base item was resolved. See [Enchantments](Rewards-and-Actions#enchantments) for accepted enchantment names, including custom ones.

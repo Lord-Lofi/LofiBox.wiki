@@ -36,7 +36,7 @@ rewards:
     # Actions that fire when this reward is won.
     actions:
       - "[message] <aqua>You received 5 Diamonds!"
-      - "[sound] BLOCK_AMETHYST_BLOCK_CHIME"
+      - "[sound] block.amethyst_block.chime"
 ```
 
 ---
@@ -64,7 +64,13 @@ Players who do not qualify for a permission-gated reward are re-rolled from the 
 
 ## Enchantments
 
-Specify enchantments under `enchants:` using the Bukkit enchantment name and level:
+Specify enchantments under `enchants:` with the enchantment's name and level. Accepted names:
+
+- Minecraft keys, in any case: `sharpness`, `SHARPNESS`, or `minecraft:sharpness`
+- Custom enchantments from datapacks: `namespace:key`
+- Old Bukkit names, for existing configs: `DAMAGE_ALL`, `DURABILITY`, `LOOT_BONUS_BLOCKS`, etc.
+
+Unknown names are skipped.
 
 ```yaml
 enchants:
@@ -100,9 +106,9 @@ Shows a title. Separate title and subtitle with `;`.
 ```
 
 ### `[sound]`
-Plays a sound at the player's location.
+Plays a sound at the player's location. Uses the same names as box sounds (see [Sound Names](Creating-Boxes#sound-names)): sound keys, custom resource-pack sounds, or old-style names.
 ```yaml
-- "[sound] ENTITY_ENDER_DRAGON_GROWL"
+- "[sound] entity.ender_dragon.growl"
 ```
 
 ### `[command]`

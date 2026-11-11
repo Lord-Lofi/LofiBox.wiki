@@ -79,7 +79,7 @@ The `item:` section under the root of the box file defines what the box looks li
 
 ## Sound Names
 
-Sounds follow the Bukkit `Sound` enum format. Dots are converted to underscores automatically, so both `block.chest.open` and `BLOCK_CHEST_OPEN` work.
+Use Minecraft sound keys, like `block.chest.open`. Keys are played directly, so **custom resource-pack sounds** work too (e.g. `myserver:crate.open`). Old-style names like `BLOCK_CHEST_OPEN` are still accepted for existing configs. Unknown sounds are ignored.
 
 Common values:
 

@@ -19,7 +19,7 @@ Then depend on LofiBox in your `pom.xml` (install the jar locally or use a local
 <dependency>
     <groupId>dev.lofibox</groupId>
     <artifactId>LofiBox</artifactId>
-    <version>1.5.0</version>
+    <version>1.7.0</version>
     <scope>provided</scope>
 </dependency>
 ```
